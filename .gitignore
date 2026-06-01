@@ -1,0 +1,21 @@
+# Ambiente Virtual
+.venv/
+venv/
+env/
+
+# Cache do Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Ficheiros do Pytest
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Configurações do VS Code
+.vscode/
+
+# Ficheiros do Sistema
+.DS_Store
+Thumbs.db
